@@ -1,0 +1,66 @@
+// Ported verbatim from the design's DICT / MONTHS / MONTHS_FULL.
+
+export const DICT = {
+  en: {
+    appTitle: 'Household Budget', appSub: 'LA & Marie · CAD', monthly: 'Monthly', annual: 'Annual',
+    income: 'Income', expenses: 'Expenses', surplus: 'Surplus', deficit: 'Deficit',
+    perMonth: 'per month', perYear: 'per year',
+    yearTitle: 'The year at a glance', yearSub: '12 months · income vs expenses (steady plan)',
+    incomeYr: 'Income / yr', expensesYr: 'Expenses / yr', savedYr: 'Net / yr',
+    incomeTitle: 'Income', expensesTitle: 'Expenses', editHint: 'Tap any name or amount · totals update live',
+    addItem: '+ Add item', addIncome: '+ Add income', addCategory: '+ Add expense category', newCategory: 'New category',
+    debtStrategy: 'Debt strategy', youOwe: 'You owe', interestCosting: 'interest is costing', debtFree: 'Debt-free', withCurrent: 'At current payments', aggressive: 'Aggressive plan', interestSaved: 'Interest saved', extraToDebt: 'from your aggressive surplus plan', attackFirst: 'Attack first', payMinimum: 'Minimum', balance: 'Balance', apr: 'APR', payment: 'Payment', monthlyInterestL: 'Interest / mo', payoff: 'Debt-free', totalInterestL: 'Interest left', freeUp: 'When debt-free you free up', toInvest: 'a month to invest & build wealth', addDebt: '+ Add debt', newDebt: 'New debt',
+    netWorth: 'Net worth', assets: 'Assets', addAsset: '+ Add asset', newAsset: 'New asset',
+    surplusPlan: 'Surplus plan', monthlySurplus: 'Surplus', toAllocate: 'to allocate', overspendWarn: 'You’re spending more than you earn — trim expenses before allocating.',
+    allocDebtL: 'Attack debt', allocEmergL: 'Emergency fund', allocInvestL: 'Invest & grow',
+    sinkingFunds: 'Sinking funds', sinkingSub: 'Irregular bills, set aside monthly', setAsideMo: 'Set aside / mo', annualL: 'yr', addSink: '+ Add fund', newSink: 'New fund',
+    wealth: 'Wealth projection', wealthSub: 'Investing your surplus + freed debt payments at', proj5: 'In 5 years', proj10: 'In 10 years', investingNow: 'Starting from',
+    logTitle: 'Actuals for', actualIncomeL: 'Actual income', actualSpendingL: 'Actual spending', usingPlan: 'Using plan', usingActual: 'Logged', resetToPlan: 'Reset to plan', logHint: 'Log what really happened — it updates this month, the season and the year chart.',
+    goalsTitle: 'Goals — debt & savings', setAside: '/ month set aside across goals', addGoal: '+ Add goal',
+    saved: 'Saved', target: 'Target', perMonthField: 'Per month', of: 'of', remove: 'Remove',
+    priority: 'Priority', setPriority: 'Set priority', kPayoff: 'Debt paydown', kSave: 'Saving', kReserve: 'Reserve',
+    footer: 'A planning model — nothing here moves real money. Edit any amount to match your real numbers; everything saves automatically.',
+    helper: 'Budget helper', helperSub: 'Knows your full budget', clear: 'Clear', tryAsking: 'Try asking…',
+    chatPlaceholder: 'Ask about your budget…', send: 'Send',
+    s1: 'Can we afford our monthly expenses?', s2: 'Where does most of our money go?', s3: 'Where can we trim to pay debt faster?', s4: 'Are we saving enough for vacation?',
+    scopeMonth: 'Month', scopeSeason: 'Season', scopeYear: 'Year', fullYear: 'Full year 2026',
+    seasonWinter: 'Winter', seasonSpring: 'Spring', seasonSummer: 'Summer', seasonFall: 'Fall',
+    newGoal: 'New goal', newItem: 'New item', newIncome: 'New income',
+  },
+  fr: {
+    appTitle: 'Budget familial', appSub: 'LA & Marie · CAD', monthly: 'Mensuel', annual: 'Annuel',
+    income: 'Revenus', expenses: 'Dépenses', surplus: 'Surplus', deficit: 'Déficit',
+    perMonth: 'par mois', perYear: 'par an',
+    yearTitle: 'L’année en un coup d’œil', yearSub: '12 mois · revenus vs dépenses (plan stable)',
+    incomeYr: 'Revenus / an', expensesYr: 'Dépenses / an', savedYr: 'Net / an',
+    incomeTitle: 'Revenus', expensesTitle: 'Dépenses', editHint: 'Touchez un nom ou un montant · totaux en direct',
+    addItem: '+ Ajouter', addIncome: '+ Ajouter un revenu', addCategory: '+ Ajouter une catégorie', newCategory: 'Nouvelle catégorie',
+    debtStrategy: 'Stratégie de dette', youOwe: 'Vous devez', interestCosting: 'les intérêts coûtent', debtFree: 'Sans dette', withCurrent: 'Paiements actuels', aggressive: 'Plan agressif', interestSaved: 'Intérêts économisés', extraToDebt: 'de votre plan agressif', attackFirst: 'Attaquer', payMinimum: 'Minimum', balance: 'Solde', apr: 'TAEG', payment: 'Paiement', monthlyInterestL: 'Intérêts / mois', payoff: 'Sans dette', totalInterestL: 'Intérêts restants', freeUp: 'Sans dette, vous libérez', toInvest: 'par mois à investir', addDebt: '+ Ajouter une dette', newDebt: 'Nouvelle dette',
+    netWorth: 'Valeur nette', assets: 'Actifs', addAsset: '+ Ajouter un actif', newAsset: 'Nouvel actif',
+    surplusPlan: 'Plan du surplus', monthlySurplus: 'Surplus', toAllocate: 'à répartir', overspendWarn: 'Vous dépensez plus que vous gagnez — réduisez avant de répartir.',
+    allocDebtL: 'Attaquer la dette', allocEmergL: 'Fonds d’urgence', allocInvestL: 'Investir',
+    sinkingFunds: 'Fonds d’amortissement', sinkingSub: 'Factures irrégulières, réservées chaque mois', setAsideMo: 'Réserve / mois', annualL: 'an', addSink: '+ Ajouter un fonds', newSink: 'Nouveau fonds',
+    wealth: 'Projection de patrimoine', wealthSub: 'Investir votre surplus + paiements libérés à', proj5: 'Dans 5 ans', proj10: 'Dans 10 ans', investingNow: 'À partir de',
+    logTitle: 'Réel pour', actualIncomeL: 'Revenu réel', actualSpendingL: 'Dépense réelle', usingPlan: 'Selon le plan', usingActual: 'Réel saisi', resetToPlan: 'Réinitialiser', logHint: 'Saisissez ce qui s’est vraiment passé — met à jour ce mois, la saison et le graphique annuel.',
+    goalsTitle: 'Objectifs — dettes & épargne', setAside: '/ mois réservés aux objectifs', addGoal: '+ Ajouter un objectif',
+    saved: 'Épargné', target: 'Cible', perMonthField: 'Par mois', of: 'sur', remove: 'Retirer',
+    priority: 'Prioritaire', setPriority: 'Définir priorité', kPayoff: 'Remboursement', kSave: 'Épargne', kReserve: 'Réserve',
+    footer: 'Un modèle de planification — rien ici ne déplace d’argent réel. Modifiez n’importe quel montant; tout s’enregistre automatiquement.',
+    helper: 'Assistant budget', helperSub: 'Connaît tout votre budget', clear: 'Effacer', tryAsking: 'Essayez de demander…',
+    chatPlaceholder: 'Posez une question sur votre budget…', send: 'Envoyer',
+    s1: 'Peut-on payer nos dépenses mensuelles?', s2: 'Où va la majeure partie de notre argent?', s3: 'Où couper pour rembourser plus vite?', s4: 'Épargne-t-on assez pour les vacances?',
+    scopeMonth: 'Mois', scopeSeason: 'Saison', scopeYear: 'Année', fullYear: 'Année complète 2026',
+    seasonWinter: 'Hiver', seasonSpring: 'Printemps', seasonSummer: 'Été', seasonFall: 'Automne',
+    newGoal: 'Nouvel objectif', newItem: 'Nouvel élément', newIncome: 'Nouveau revenu',
+  },
+};
+
+export const MONTHS = {
+  en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+  fr: ['jan', 'fév', 'mar', 'avr', 'mai', 'jun', 'jui', 'aoû', 'sep', 'oct', 'nov', 'déc'],
+};
+
+export const MONTHS_FULL = {
+  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+  fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
+};

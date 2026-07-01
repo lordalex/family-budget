@@ -1,0 +1,24 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      - PORT=8080
+      - DB_PATH=/data/budget.db
+      # Set these in a .env file next to this compose file to enable the AI helper.
+      # Without ANTHROPIC_API_KEY the chat degrades gracefully to an offline notice.
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - ANTHROPIC_MODEL=${ANTHROPIC_MODEL:-claude-sonnet-5}
+    volumes:
+      - budget-data:/data
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+volumes:
+  budget-data:
